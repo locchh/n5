@@ -210,3 +210,4 @@ EOF
 |---|---|
 | `assets/japanese_n5_review_2026-12-02.md` | `src/raw/a1/topic-08-mua-sam/bai-15/` (tu-vung, kanji, rikai) |
 | `assets/japanese_n5_review_2026-12-04.md` | `src/raw/a1/topic-07-pho-phuong/kien-thuc-bo-sung-3/` (tu-vung, kanji, rikai) |
+| `assets/2026-12-08.md` | `src/raw/a1/topic-08-mua-sam/bai-16/` (tu-vung, kanji, rikai) |
