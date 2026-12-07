@@ -1,0 +1,22 @@
+# Tool / editor state
+.tab/
+.playwright-mcp/
+.claude/
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp & backup files
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Office lock files (e.g. while an .xlsx/.docx is open)
+~$*
+.~lock.*#

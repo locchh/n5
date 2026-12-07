@@ -1,0 +1,146 @@
+# Tiếng Nhật N5 — Marugoto A1 & A2-1
+
+> Ghi chú học tiếng Nhật trình độ N5 (khóa Japanese N5 (JF A2-1.1), giáo trình Marugoto A1 và A2-1), viết bằng tiếng Việt. Sắp xếp theo đúng lộ trình khóa học: Giáo trình → Topic → Bài. Mỗi bài có thể có ghi chú chi tiết (từ vựng, kanji, ngữ pháp) và danh sách từ vựng tổng hợp; giữa các topic có các buổi Kiến thức bổ sung. Tất cả là file Markdown dạng văn bản thuần.
+
+Cách tổ chức:
+
+- `raw/a1/` là giáo trình Marugoto A1 (Bài 1–18), `raw/a2-1/` là Marugoto A2-1 (Bài 1–10). Số bài bắt đầu lại từ 1 ở A2-1, nên `raw/a2-1/.../bai-04/` khác với `raw/a1/.../bai-04/`.
+- `raw/<giáo trình>/topic-NN-<tên topic>/bai-NN/` là một bài. Các file có thể có:
+  - `tu-vung.md`: từ vựng chi tiết, cột Từ vựng, Trọng âm, Phiên âm Romaji, Ý nghĩa, Loại từ. Cột Trọng âm: ￢ là chỗ cao độ hạ xuống; ￣ là giữ cao độ ngang (không hạ).
+  - `kanji.md`: cột Kanji, Âm Hán Việt, Onyomi, Kunyomi, Ý nghĩa, Ví dụ.
+  - `rikai.md`: ngữ pháp kèm mẫu câu.
+  - `tu-vung-tong-hop.md`: danh sách từ vựng tổng hợp của bài (chỉ có Từ vựng và Ý nghĩa; từ in **đậm** là từ quan trọng).
+- `kien-thuc-bo-sung-N/` là buổi Kiến thức bổ sung (N), nằm trong topic học ngay trước buổi đó.
+
+Cách đọc tài liệu này (dành cho AI):
+
+1. Mọi link bên dưới bắt đầu bằng `/` (không có tên miền). Ghép link với địa chỉ của trang web nơi bạn mở file này (ví dụ link `/syllabus.md` trên trang `https://<tên miền>/llms.txt` là `https://<tên miền>/syllabus.md`).
+2. Tìm theo bài: tìm mục `## <Giáo trình> · Topic …` chứa bài đó, rồi mở link của bài.
+   Tìm theo ngày: mở Syllabus (mục 8 "Lịch học") để biết ngày đó học bài nào, rồi quay lại đây.
+3. Mỗi bài theo thứ tự: Từ vựng → Kanji → Ngữ pháp → Từ vựng tổng hợp.
+4. Nếu không mở được một link, mở trang chủ HTML `/` (index.html): mỗi topic có link "Toàn bộ … trên một trang" chứa toàn bộ ghi chú của topic đó. Mỗi phần có dòng `Nguồn: <URL>`; tìm đúng URL đó trong trang để đọc phần tương ứng.
+5. Khi học cùng người dùng: chỉ dùng nội dung trong các file này (không tự bịa từ vựng hay ngữ pháp), và trả lời bằng tiếng Việt.
+
+## Khóa học
+
+- [Syllabus](/syllabus.md): thông tin khóa học, mục tiêu, cách đánh giá, lộ trình Giáo trình → Topic → Bài, lịch học 63 buổi (ngày học, ngày test), giáo trình và link tham khảo
+- [Fundamentals & Cores](/fundamentals-cores.md): nền tảng dùng xuyên suốt (chữ viết, chia từ loại, trợ từ, こ・そ・あ・ど, từ để hỏi, số và thời gian) và 16 mẫu câu cốt lõi Bài 3–10, KTBS 1–2, cần trước khi học Bài 11–18
+
+## A1 · Topic 2: Tôi
+
+Bài 3 「どうぞ　よろしく」 (Rất hân hạnh) và Bài 4 「かぞくは　３にんです」 (Gia đình tôi có 3 người): giới thiệu bản thân, gia đình.
+
+- [Bài 3 — Từ vựng](/raw/a1/topic-02-toi/bai-03/tu-vung.md): 16 từ — nghề nghiệp, quốc gia, ngôn ngữ
+- [Bài 3 — Ngữ pháp](/raw/a1/topic-02-toi/bai-03/rikai.md): …は …です; …が できます; …も …
+- [Bài 4 — Từ vựng](/raw/a1/topic-02-toi/bai-04/tu-vung.md): 22 từ — thành viên gia đình (của mình / của người khác)
+- [Bài 4 — Ngữ pháp](/raw/a1/topic-02-toi/bai-04/rikai.md): …と…; …に すんで います; …の…
+- [Bài 4 — Từ vựng tổng hợp](/raw/a1/topic-02-toi/bai-04/tu-vung-tong-hop.md): 40 từ — gia đình, đếm người, tuổi, nơi sống
+
+## A1 · Topic 3: Đồ ăn
+
+Bài 5 「なにが　すきですか」 (Bạn thích ăn gì?) và Bài 6 「どこで　食べますか」 (Hôm nay ăn ở đâu?): đồ ăn, đồ uống, quán ăn. Sau đó là Kiến thức bổ sung (1).
+
+- [Bài 5 — Từ vựng](/raw/a1/topic-03-do-an/bai-05/tu-vung.md): 16 từ — món ăn, đồ uống
+- [Bài 5 — Kanji](/raw/a1/topic-03-do-an/bai-05/kanji.md): 魚 肉 卵 水
+- [Bài 5 — Ngữ pháp](/raw/a1/topic-03-do-an/bai-05/rikai.md): …が すきです; …を …ます; よく …ます
+- [Bài 5 — Từ vựng tổng hợp](/raw/a1/topic-03-do-an/bai-05/tu-vung-tong-hop.md): 26 từ — đồ ăn, đồ uống
+- [Bài 6 — Từ vựng](/raw/a1/topic-03-do-an/bai-06/tu-vung.md): 8 từ — tính từ về món ăn/quán (ngon, đắt, rẻ…), tiệm ~, ăn
+- [Bài 6 — Kanji](/raw/a1/topic-03-do-an/bai-06/kanji.md): 食 飲
+- [Bài 6 — Ngữ pháp](/raw/a1/topic-03-do-an/bai-06/rikai.md): すきな…は…です; …で…ます
+- [Bài 6 — Từ vựng tổng hợp](/raw/a1/topic-03-do-an/bai-06/tu-vung-tong-hop.md): 40 từ — quán ăn, món ăn, nhận xét món ăn
+- [Kiến thức bổ sung 1 — Ngữ pháp](/raw/a1/topic-03-do-an/kien-thuc-bo-sung-1/rikai.md): これ／それ／あれは Nです; この／その／あの + N; N の N です; Vます
+
+## A1 · Topic 4: Nhà cửa
+
+Bài 7 「へやが　３つ　あります」 (Nhà tôi có 3 phòng) và Bài 8 「いい　へやですね」 (Phòng đẹp thế!): nhà ở, phòng, đồ đạc.
+
+- [Bài 7 — Từ vựng](/raw/a1/topic-04-nha-cua/bai-07/tu-vung.md): 18 từ — nhà, phòng, đồ đạc, tính từ miêu tả nhà
+- [Bài 7 — Ngữ pháp](/raw/a1/topic-04-nha-cua/bai-07/rikai.md): …に…が あります; …に…が います; …は…いです; …と すんで います
+- [Bài 7 — Từ vựng tổng hợp](/raw/a1/topic-04-nha-cua/bai-07/tu-vung-tong-hop.md): 39 từ — nhà, phòng, đồ đạc
+- [Bài 8 — Từ vựng](/raw/a1/topic-04-nha-cua/bai-08/tu-vung.md): 12 từ — đồ vật, các khu vực trong nhà
+- [Bài 8 — Kanji](/raw/a1/topic-04-nha-cua/bai-08/kanji.md): 大 小 新 古
+- [Bài 8 — Ngữ pháp](/raw/a1/topic-04-nha-cua/bai-08/rikai.md): …は…の…です
+- [Bài 8 — Từ vựng tổng hợp](/raw/a1/topic-04-nha-cua/bai-08/tu-vung-tong-hop.md): 31 từ — đồ vật, khu vực trong nhà
+
+## A1 · Topic 5: Sinh hoạt
+
+Bài 9 「なんじに　おきますか」 (Bạn dậy lúc mấy giờ?) và Bài 10 「いつが　いいですか」 (Lúc nào thì được?): giờ giấc, hoạt động hằng ngày, lịch hẹn. Sau đó là Kiến thức bổ sung (2).
+
+- [Bài 9 — Từ vựng](/raw/a1/topic-05-sinh-hoat/bai-09/tu-vung.md): 13 từ — động từ sinh hoạt hằng ngày
+- [Bài 9 — Kanji](/raw/a1/topic-05-sinh-hoat/bai-09/kanji.md): 時 分 半
+- [Bài 9 — Ngữ pháp](/raw/a1/topic-05-sinh-hoat/bai-09/rikai.md): …じです; …じに …ます
+- [Bài 9 — Từ vựng tổng hợp](/raw/a1/topic-05-sinh-hoat/bai-09/tu-vung-tong-hop.md): 36 từ — giờ giấc, hoạt động hằng ngày
+- [Bài 10 — Từ vựng](/raw/a1/topic-05-sinh-hoat/bai-10/tu-vung.md): 29 từ — hoạt động, địa điểm, ngày/tuần/tháng/năm, thứ trong tuần
+- [Bài 10 — Kanji](/raw/a1/topic-05-sinh-hoat/bai-10/kanji.md): 月 火 木 金 土 日
+- [Bài 10 — Ngữ pháp](/raw/a1/topic-05-sinh-hoat/bai-10/rikai.md): …から …までです; …じかん …ます
+- [Bài 10 — Từ vựng tổng hợp](/raw/a1/topic-05-sinh-hoat/bai-10/tu-vung-tong-hop.md): 42 từ — ngày tháng, thứ, lịch hẹn
+- [Kiến thức bổ sung 2 — Ngữ pháp](/raw/a1/topic-05-sinh-hoat/kien-thuc-bo-sung-2/rikai.md): N で Vます; cách đếm (かぞえかた); …は いくら ですか; …かかります
+
+## A1 · Topic 6: Ngày nghỉ (1)
+
+Bài 11 「しゅみは　なんですか」 (Sở thích của bạn là gì?) và Bài 12 「いっしょに　いきませんか」 (Cùng đi với tớ không?): sở thích, rủ đi chơi.
+
+- [Bài 11 — Từ vựng tổng hợp](/raw/a1/topic-06-ngay-nghi-1/bai-11/tu-vung-tong-hop.md): 59 từ — sở thích, thể thao, phim, âm nhạc, thể loại
+- [Bài 12 — Từ vựng tổng hợp](/raw/a1/topic-06-ngay-nghi-1/bai-12/tu-vung-tong-hop.md): 45 từ — sự kiện, lễ hội, ngày tháng
+
+## A1 · Topic 7: Phố phường
+
+Bài 13 「どうやって　いきますか」 (Đi bằng cách nào?) và Bài 14 「ゆうめいな　おてらです」 (Đây là một ngôi chùa nổi tiếng): giao thông, địa điểm, chỉ đường. Sau đó là Kiến thức bổ sung (3).
+
+- [Bài 13 — Từ vựng tổng hợp](/raw/a1/topic-07-pho-phuong/bai-13/tu-vung-tong-hop.md): 40 từ — phương tiện giao thông, địa điểm trong thành phố
+- [Bài 14 — Từ vựng tổng hợp](/raw/a1/topic-07-pho-phuong/bai-14/tu-vung-tong-hop.md): 35 từ — địa điểm, chỉ đường, vị trí, giờ mở cửa
+- [Kiến thức bổ sung 3 — Từ vựng](/raw/a1/topic-07-pho-phuong/kien-thuc-bo-sung-3/tu-vung.md): 19 từ — số lần, khoảng thời gian, du lịch, về quê, どうして, だけ, ぜんぜん
+- [Kiến thức bổ sung 3 — Kanji](/raw/a1/topic-07-pho-phuong/kien-thuc-bo-sung-3/kanji.md): 回 目 週 間 月 年 雨 降 帰 遠 旅 行
+- [Kiến thức bổ sung 3 — Ngữ pháp](/raw/a1/topic-07-pho-phuong/kien-thuc-bo-sung-3/rikai.md): Khoảng thời gian に Số lần Vます; thời điểm và khoảng thời gian; …から、…; từ để hỏi + も + phủ định; …だけ; đếm số lần ～回; khoảng thời gian 週間・ヶ月・年; tổng kết
+
+## A1 · Topic 8: Mua sắm
+
+Bài 15 「かわいい」 (Đáng yêu quá!) và Bài 16 「これ、ください」 (Cho tôi mua cái này): quà tặng, mong muốn, cho và nhận, đếm đồ vật, quần áo, giá cả.
+
+- [Bài 15 — Từ vựng](/raw/a1/topic-08-mua-sam/bai-15/tu-vung.md): 17 từ — quà tặng, đồ vật, tính từ (đáng yêu, ngầu, sành điệu…), あげます／もらいます／くれます
+- [Bài 15 — Kanji](/raw/a1/topic-08-mua-sam/bai-15/kanji.md): 欲 時計 本 花 服 母 妹 誕生日 去年 新 何 誰 枚 冊 個 人
+- [Bài 15 — Ngữ pháp](/raw/a1/topic-08-mua-sam/bai-15/rikai.md): N が ほしいです; あげます; もらいます; くれます; bổ nghĩa cho danh từ; trợ số từ まい・ほん・こ・さつ・にん; review checklist
+- [Bài 15 — Từ vựng tổng hợp](/raw/a1/topic-08-mua-sam/bai-15/tu-vung-tong-hop.md): 49 từ — đồ vật, quà tặng, quà lưu niệm
+- [Bài 16 — Từ vựng tổng hợp](/raw/a1/topic-08-mua-sam/bai-16/tu-vung-tong-hop.md): 46 từ — quần áo, kích cỡ, màu sắc, giá tiền
+
+## A1 · Topic 9: Ngày nghỉ (2)
+
+Bài 17 「たのしかったです」 (Chuyến đi rất vui) và Bài 18 「つぎは　きょうとに　いきたいです」 (Lần tới tôi muốn đi Kyoto): kỳ nghỉ, cảm nhận, du lịch.
+
+- [Bài 17 — Từ vựng tổng hợp](/raw/a1/topic-09-ngay-nghi-2/bai-17/tu-vung-tong-hop.md): 25 từ — hoạt động cuối tuần, cảm nhận
+- [Bài 18 — Từ vựng tổng hợp](/raw/a1/topic-09-ngay-nghi-2/bai-18/tu-vung-tong-hop.md): 31 từ — du lịch, kế hoạch, hành lý, tính từ
+
+## A2-1 · Topic 1: Tôi và Gia đình
+
+Bài 1 「東京に すんでいます」 (Đang sống tại Tokyo) và Bài 2 「しゅみは クラシックを 聞くことです」 (Sở thích của tôi là nghe nhạc cổ điển).
+
+- [Bài 1 — Từ vựng tổng hợp](/raw/a2-1/topic-01-toi-va-gia-dinh/bai-01/tu-vung-tong-hop.md): 23 từ — họ hàng, gia đình, công việc, kết hôn
+- [Bài 2 — Từ vựng tổng hợp](/raw/a2-1/topic-01-toi-va-gia-dinh/bai-02/tu-vung-tong-hop.md): 29 từ — sở thích, giới thiệu bản thân
+
+## A2-1 · Topic 2: Các mùa và thời tiết
+
+Bài 3 「日本はいま、はるです」 (Nhật Bản đang là mùa xuân) và Bài 4 「いい　てんきですね」 (Thời tiết đẹp quá nhỉ).
+
+- [Bài 3 — Từ vựng tổng hợp](/raw/a2-1/topic-02-cac-mua-va-thoi-tiet/bai-03/tu-vung-tong-hop.md): 44 từ — mùa, thời tiết, nhiệt độ, sự kiện theo mùa
+- [Bài 4 — Từ vựng tổng hợp](/raw/a2-1/topic-02-cac-mua-va-thoi-tiet/bai-04/tu-vung-tong-hop.md): 25 từ — thời tiết, bầu trời, dự báo thời tiết
+
+## A2-1 · Topic 3: Thành phố của tôi
+
+Bài 5 「この　こうえんは　ひろくて、きれいです」 (Công viên này rộng và đẹp) và Bài 6 「まっすぐ　行ってください」 (Hãy đi thẳng).
+
+- [Bài 5 — Từ vựng tổng hợp](/raw/a2-1/topic-03-thanh-pho-cua-toi/bai-05/tu-vung-tong-hop.md): 31 từ — địa điểm, miêu tả nơi chốn, gợi ý
+- [Bài 6 — Từ vựng tổng hợp](/raw/a2-1/topic-03-thanh-pho-cua-toi/bai-06/tu-vung-tong-hop.md): 29 từ — tòa nhà, đường phố, chỉ đường
+
+## A2-1 · Topic 4: Đi ra ngoài
+
+Bài 7 「10時でもいいですか」 (10 giờ có được không?) và Bài 8 「もうやけいを見に行きましたか」 (Bạn đã đi ngắm cảnh đêm bao giờ chưa?).
+
+- [Bài 7 — Từ vựng tổng hợp](/raw/a2-1/topic-04-di-ra-ngoai/bai-07/tu-vung-tong-hop.md): 20 từ — hẹn gặp, đến muộn, sự cố, liên lạc
+- [Bài 8 — Từ vựng tổng hợp](/raw/a2-1/topic-04-di-ra-ngoai/bai-08/tu-vung-tong-hop.md): 29 từ — tham quan, địa điểm du lịch, kinh nghiệm, dự định
+
+## A2-1 · Topic 5: Ngôn ngữ và văn hóa nước ngoài
+
+Bài 9 「日本語は　はつおんが　かんたんです」 (Phát âm tiếng Nhật thật dễ) và Bài 10 「いつか　日本に　行きたいです」 (Tôi muốn đến Nhật vào một ngày nào đó).
+
+- [Bài 9 — Từ vựng tổng hợp](/raw/a2-1/topic-05-ngon-ngu-va-van-hoa-nuoc-ngoai/bai-09/tu-vung-tong-hop.md): 37 từ — trường học, học ngoại ngữ
+- [Bài 10 — Từ vựng tổng hợp](/raw/a2-1/topic-05-ngon-ngu-va-van-hoa-nuoc-ngoai/bai-10/tu-vung-tong-hop.md): 26 từ — du học, công tác, dịch thuật, tương lai, tần suất
